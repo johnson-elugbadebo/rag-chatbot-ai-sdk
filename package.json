@@ -1,0 +1,17 @@
+{
+  "name": "ai-sdk",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build:client": "yarn workspace client build"
+  },
+  "packageManager": "yarn@4.10.3",
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "rimraf": "^6.1.2"
+  }
+}
